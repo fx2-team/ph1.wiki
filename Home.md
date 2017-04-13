@@ -19,7 +19,4 @@
  - [ ] 次回日程と場所
 
 ### ３．トレードにむけた進め方
-![ws000003](https://cloud.githubusercontent.com/assets/1835185/24740725/9e9c31b2-1add-11e7-9f6d-cbf78b891ed1.JPG)
-
-
 
