@@ -22,3 +22,9 @@
 
 ### ３．トレードにむけた進め方
 ![ws000003](https://cloud.githubusercontent.com/assets/1835185/24740725/9e9c31b2-1add-11e7-9f6d-cbf78b891ed1.JPG)
+
+### ４．参考URL
+
+　アービトラージロジック
+　http://fxantenna.com/post-1450/
+
