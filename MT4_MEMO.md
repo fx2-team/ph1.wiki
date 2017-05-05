@@ -5,7 +5,11 @@ pvalueの計算結果やトレードシグナルのMT4との受け渡しは、cs
 `WebRequest`　という関数で実現可能そう。
 #### 参考URLs
  * http://yukifx.web.fc2.com/sub/reference/05_common_func/cone/commonfunc_webrequest.html  
- * http://qiita.com/T_Umezaki/items/05302aec04048e280dfe  
+ * http://qiita.com/T_Umezaki/items/05302aec04048e280dfe 
+
+### 注意点
+ * どうやら WebRequest 関数はストラテジーテスターからは呼び出せないので、バックテスト時は別の方法を考える必要がある。
+  * バックテスト時は、あらかじめシグナルを分単位で書き出しておき、ファイル読み込みで対応すればOKか
 
 
 ### 機械学習によるトレードシグナル開発
