@@ -15,3 +15,6 @@ pvalueの計算結果やトレードシグナルのMT4との受け渡しは、cs
 ### 機械学習によるトレードシグナル開発
 http://qiita.com/ryo_grid/items/56a086fee1b780157df7  
 上記のように、各種テクニカル指標データを説明変数としてPythonやRで機械学習モデルを構築し、MT4ではそのシグナルの強弱に応じた取引を行うだけのアーキテクチャも有りかもしれない。（Pythonには機械学習ライブラリが豊富にあるため）
+
+### モデル評価（Simulated Historical Forecast）
+https://image.slidesharecdn.com/prophet-170524062907/95/prophet-facebook-53-638.jpg?cb=1495610490
